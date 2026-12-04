@@ -4,27 +4,44 @@
 
 <div align="center">
 
-## 🛠️ Tech Stack
+## 💻 Software & Tools
 
-<img src="https://skillicons.dev/icons?i=python,java,cpp,js,ts,html,css,react,nodejs,mongodb,mysql,git,github,docker,vscode,linux&perline=8" />
+<img src="https://skillicons.dev/icons?i=vscode,visualstudio,idea,pycharm,androidstudio,postman,figma,notion,github,git,docker,linux&perline=8" />
 
 <br/>
 
-## 🔗 Connect With Me
+## 🛠️ Tech Stack
+
+<img src="https://skillicons.dev/icons?i=python,java,cpp,js,ts,html,css,react,nodejs,mongodb,mysql&perline=8" />
+
+<br/>
+
+## 🌐 My Channels
+
+<a href="https://github.com/ns-developer-12">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 <a href="https://t.me/ns_developer_12">
-  <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"/>
+<img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"/>
 </a>
 
 <br/><br/>
 
 ## 📚 Useful Resources
 
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white"/>
+<a href="https://stackoverflow.com">
 <img src="https://img.shields.io/badge/Stack_Overflow-F58025?style=flat&logo=stackoverflow&logoColor=white"/>
+</a>
+<a href="https://developer.mozilla.org">
 <img src="https://img.shields.io/badge/MDN-000000?style=flat&logo=mdnwebdocs&logoColor=white"/>
+</a>
+<a href="https://devdocs.io">
 <img src="https://img.shields.io/badge/DevDocs-333333?style=flat&logo=devdotto&logoColor=white"/>
+</a>
+<a href="https://roadmap.sh">
 <img src="https://img.shields.io/badge/Roadmap.sh-000000?style=flat&logo=roadmapdotsh&logoColor=white"/>
+</a>
 
 <br/><br/>
 
