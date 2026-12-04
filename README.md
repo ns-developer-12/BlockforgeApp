@@ -1,13 +1,53 @@
 # بلاک‌فورج (BlockForge) — V1.2
 
 ---
+
 <div align="center">
 
-# 🚀 Your Project Name
+## 🛠️ Tech Stack
 
-### Your awesome project description
+<img src="https://skillicons.dev/icons?i=python,java,cpp,js,ts,html,css,react,nodejs,mongodb,mysql,git,github,docker,vscode,linux&perline=8" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=150&section=header&text=Welcome&fontSize=50&fontColor=ffffff" width="100%"/>
+<br/>
+
+## 🔗 Connect With Me
+
+<a href="https://github.com/YOUR_USERNAME">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://linkedin.com/in/YOUR_USERNAME">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="https://stackoverflow.com/users/YOUR_ID">
+  <img src="https://img.shields.io/badge/Stack_Overflow-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white"/>
+</a>
+<a href="https://t.me/YOUR_USERNAME">
+  <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+## 📚 Useful Resources
+
+<a href="https://github.com">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white"/>
+</a>
+<a href="https://stackoverflow.com">
+  <img src="https://img.shields.io/badge/Stack_Overflow-F58025?style=flat&logo=stackoverflow&logoColor=white"/>
+</a>
+<a href="https://developer.mozilla.org">
+  <img src="https://img.shields.io/badge/MDN-000000?style=flat&logo=mdnwebdocs&logoColor=white"/>
+</a>
+<a href="https://devdocs.io">
+  <img src="https://img.shields.io/badge/DevDocs-333333?style=flat&logo=devdotto&logoColor=white"/>
+</a>
+<a href="https://roadmap.sh">
+  <img src="https://img.shields.io/badge/Roadmap.sh-000000?style=flat&logo=roadmapdotsh&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=2&section=footer"/>
 
 </div>
 
