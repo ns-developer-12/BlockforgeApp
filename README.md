@@ -2,62 +2,20 @@
 
 ---
 
-<div align="center">
-
 ## 💻 Software & Tools
 
-<img src="https://skillicons.dev/icons?i=vscode,visualstudio,idea,pycharm,androidstudio,postman,figma,notion,github,git,docker,linux&perline=8" />
+<img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white"/>
+<img src="https://img.shields.io/badge/Android_SDK-3DDC84?style=for-the-badge&logo=android&logoColor=white"/>
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+<img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
 
 <br/>
 
-## 🛠️ Tech Stack
+## 📦 Version
 
-<img src="https://skillicons.dev/icons?i=python,java,cpp,js,ts,html,css,react,nodejs,mongodb,mysql&perline=8" />
-
-<br/>
-
-## 🌐 My Channels
-
-<a href="https://github.com/ns-developer-12">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://t.me/ns_developer_12">
-<img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-## 📚 Useful Resources
-
-<a href="https://stackoverflow.com">
-<img src="https://img.shields.io/badge/Stack_Overflow-F58025?style=flat&logo=stackoverflow&logoColor=white"/>
-</a>
-<a href="https://developer.mozilla.org">
-<img src="https://img.shields.io/badge/MDN-000000?style=flat&logo=mdnwebdocs&logoColor=white"/>
-</a>
-<a href="https://devdocs.io">
-<img src="https://img.shields.io/badge/DevDocs-333333?style=flat&logo=devdotto&logoColor=white"/>
-</a>
-<a href="https://roadmap.sh">
-<img src="https://img.shields.io/badge/Roadmap.sh-000000?style=flat&logo=roadmapdotsh&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=2&section=footer"/>
-
-</div>
-
----
-
-بلاک‌فورج یک اپلیکیشن همه‌منظوره برای اندروید است که چند ابزار روزمره را کنار هم جمع کرده است: فشرده‌سازی و استخراج فایل با رمزنگاری قوی، ارسال فایل بین دو گوشی روی وای‌فای، موزیک پلیر، یادداشت و ماشین‌حساب علمی.
-
-توسعه‌دهنده: **Noxarys Entertainment**
-
-- وب‌سایت: https://ns-developer-12.github.io/blockforge/
-- گیت‌هاب: https://github.com/ns-developer-12/BlockforgeApp
-- کانال روبیکا: https://rubika.ir/noxarys
+<img src="https://img.shields.io/badge/Version-v1.2-blue?style=for-the-badge"/>
 
 ---
 ## فهرست
