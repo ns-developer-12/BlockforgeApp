@@ -31,7 +31,7 @@
 
 <br/><br/>
 
-## 💻 ابزار های کاربردی
+## 💻 ابزار های برنامه نویسی
 
 <a href="https://www.python.org">
 <img src="https://skillicons.dev/icons?i=python"/>
