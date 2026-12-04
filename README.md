@@ -6,7 +6,7 @@
 
 <div align="center">
 
-## 🛠️ ابزار های استفاده شده
+## 🛠️ ابزار های توصیه شده
 
 <a href="https://developer.android.com/studio">
 <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white"/>
