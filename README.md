@@ -31,7 +31,7 @@
 
 <br/><br/>
 
-## 💻 Tech Stack
+## 💻 ابزار های کاربردی
 
 <a href="https://www.python.org">
 <img src="https://skillicons.dev/icons?i=python"/>
@@ -66,7 +66,7 @@
 
 <br/><br/>
 
-## 📚 Useful Resources
+## 📚 فناوری و ابزار
 
 <a href="https://stackoverflow.com">
 <img src="https://img.shields.io/badge/Stack_Overflow-F58025?style=flat&logo=stackoverflow&logoColor=white"/>
