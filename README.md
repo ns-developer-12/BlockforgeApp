@@ -5,7 +5,7 @@
 
 <div align="center">
 
-## 🛠️ Software & Tools
+## 🛠️ ابزار های استفاده شده
 
 <a href="https://developer.android.com/studio">
 <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white"/>
@@ -66,7 +66,7 @@
 
 <br/><br/>
 
-## 📚 فناوری و ابزار
+## 📚 
 
 <a href="https://stackoverflow.com">
 <img src="https://img.shields.io/badge/Stack_Overflow-F58025?style=flat&logo=stackoverflow&logoColor=white"/>
