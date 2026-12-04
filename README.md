@@ -2,20 +2,78 @@
 
 ---
 
-## 💻 Software & Tools
 
-<img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white"/>
-<img src="https://img.shields.io/badge/Android_SDK-3DDC84?style=for-the-badge&logo=android&logoColor=white"/>
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-<img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+<div align="center">
+
+<!-- Header -->
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:141E30,100:243B55&height=180&section=header&text=NS%20DEVELOPER&fontSize=45&fontColor=ffffff&fontAlignY=45&desc=Software%20Developer%20%7C%20Technology%20Enthusiast&descSize=16&descAlignY=70&animation=fadeIn" width="100%"/>
 
 <br/>
 
-## 📦 Version
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Welcome+to+my+GitHub;Building+Ideas+into+Reality;Always+Learning+Something+New" />
 
-<img src="https://img.shields.io/badge/Version-v1.2-blue?style=for-the-badge"/>
+<br/><br/>
+
+<!-- Profile Links -->
+<a href="https://github.com/ns-developer-12">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://t.me/ns_developer_12">
+<img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+</div>
+
+---
+
+## 💻 Software & Tools
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=androidstudio,vscode,visualstudio,idea,pycharm,postman,figma,git,github,docker,linux&perline=7"/>
+
+</div>
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,java,cpp,js,ts,html,css,react,nodejs,mongodb,mysql&perline=7"/>
+
+</div>
+
+## 📚 Useful Resources
+
+<div align="center">
+
+<a href="https://stackoverflow.com">
+<img src="https://img.shields.io/badge/Stack_Overflow-F58025?style=flat&logo=stackoverflow&logoColor=white"/>
+</a>
+<a href="https://developer.mozilla.org">
+<img src="https://img.shields.io/badge/MDN-000000?style=flat&logo=mdnwebdocs&logoColor=white"/>
+</a>
+<a href="https://devdocs.io">
+<img src="https://img.shields.io/badge/DevDocs-333333?style=flat&logo=devdotto&logoColor=white"/>
+</a>
+<a href="https://roadmap.sh">
+<img src="https://img.shields.io/badge/Roadmap.sh-000000?style=flat&logo=roadmapdotsh&logoColor=white"/>
+</a>
+<a href="https://github.com">
+<img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:141E30,100:243B55&height=65&section=footer&text=Thanks%20for%20Visiting&fontSize=20&fontColor=ffffff"/>
+
+</div>
+
 
 ---
 ## فهرست
