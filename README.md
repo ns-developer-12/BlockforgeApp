@@ -361,17 +361,6 @@ Documents/blockforge/
 
 ---
 
-## ساخت از سورس
-
-1. مخزن را کلون کنید:
-   ```bash
-   git clone https://github.com/ns-developer-12/BlockforgeApp.git
-   ```
-2. پروژه را در **Android Studio** یا **Code On the Go** باز کنید.
-3. (اختیاری) فونت وزیرمتن را در `app/src/main/assets/fonts/` قرار دهید. فایل‌های `Vazirmatn-Regular.ttf` و `Vazirmatn-Bold.ttf`. بدون آن‌ها فونت پیش‌فرض گوشی استفاده می‌شود. جزئیات مجوز در `README.txt` همان پوشه است.
-4. اگر RAR لازم دارید، خط junrar را در `app/build.gradle.kts` از کامنت خارج کنید.
-5. بیلد کنید. **بار اول به اینترنت نیاز است** تا وابستگی‌ها (ZXing برای اسکنر کیوآر) دانلود شوند.
-
 ### مشخصات بیلد
 
 | | |
